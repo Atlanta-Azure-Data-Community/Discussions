@@ -1,2 +1,2 @@
 # Discussions
-Repo for hosting community discussions on GitHub
+Repo for hosting Atlanta Modern Data Forum community discussions on GitHub
